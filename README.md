@@ -19,4 +19,4 @@ JAVA新版跨境电商系统/多语言商城/商家入驻/一键铺货后台下�
 
 测试地址 https://scodecloud.com/pc/information/detail/7
 
-加飞机  @zhimayunshi
+加飞机 [ @zhimayunshi](https://t.me/zhimayunshi)
