@@ -18,3 +18,5 @@ JAVA新版跨境电商系统/多语言商城/商家入驻/一键铺货后台下�
 系统商品已添加，支持设置商户访问量，信誉分，关注人数，后台手动下单等功能
 
 测试地址 https://scodecloud.com/pc/information/detail/7
+
+加飞机  @zhimayunshi
